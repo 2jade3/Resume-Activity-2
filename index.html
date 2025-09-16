@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Resume — Single Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg1: #d9f2ff; 
+      --bg2: #eaf8ff;
+      --accent: #0b6cf2;
+      --card: rgba(255,255,255,0.85);
+      --muted:#646f7a;
+    }
+    *{box-sizing:border-box;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;color:#0f1724}
+    body{margin:0;min-height:100vh;background:linear-gradient(160deg,var(--bg1),var(--bg2));display:flex;align-items:center;justify-content:center;padding:32px}
+    .resume{width:100%;max-width:1000px;background:var(--card);border-radius:16px;box-shadow:0 10px 30px rgba(12,35,62,.12);overflow:hidden;display:grid;grid-template-columns:320px 1fr}
+    
+    .left{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));padding:28px 22px}
+    .photo{width:180px;height:180px;border-radius:12px;overflow:hidden;margin:0 auto;border:6px solid white;box-shadow:0 6px 18px rgba(11,108,242,.12)}
+    .photo img{width:100%;height:100%;object-fit:cover;display:block}
+    h1{font-size:22px;margin:16px 0 4px;text-align:center}
+    .role{text-align:center;color:var(--muted);font-weight:600;margin-bottom:12px}
+    .contact, .personal{margin-top:12px;font-size:14px}
+    .contact-item{display:flex;align-items:flex-start;gap:10px;padding:6px 0}
+    .label{font-weight:700;color:var(--accent);min-width:84px}
+    .small{font-size:13px;color:var(--muted)}
+    .skills{margin-top:18px}
+    .skill-pill{display:inline-block;background:rgba(11,108,242,.08);color:var(--accent);padding:6px 10px;border-radius:999px;margin:6px 6px 0 0;font-weight:600;font-size:13px}
+    .left-foot{position:absolute;bottom:18px;left:18px;right:18px;text-align:center;font-size:12px;color:var(--muted)}
+
+   
+    .right{padding:28px 32px}
+    .section{margin-bottom:18px}
+    .section h2{display:flex;align-items:center;gap:12px;margin:0 0 10px;font-size:16px}
+    .divider{height:4px;width:56px;background:linear-gradient(90deg,var(--accent),#3ab0ff);border-radius:6px}
+    p.objective{margin:0;color:#102334}
+    .info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+    .card{background:transparent;padding:10px;border-radius:8px}
+    ul.clean{margin:6px 0 0 18px}
+    .edu-item,.job-item{margin-bottom:10px}
+    .muted{color:var(--muted);font-size:13px}
+    .certs{display:flex;flex-direction:column;gap:8px}
+    .ref-list{display:flex;flex-direction:column;gap:8px}
+
+    
+    @media (max-width:880px){
+      .resume{grid-template-columns:1fr;max-width:760px}
+      .left{position:relative}s
+      .left-foot{position:static;margin-top:18px}
+    }
+
+    
+    @media print{body{padding:0} .resume{box-shadow:none;border-radius:0} .left-foot{display:none}}
+  </style>
+</head>
+<body>
+  <article class="resume" role="document">
+    <aside class="left">
+      <div class="photo" title="Replace this image with your ID photo">
+      
+        <img src="1.jpg" alt="ID photo">
+      </div>
+      <h1 id="name">Waje, Andrei Jade A.</h1>
+      
+
+      <div class="contact">
+        <div class="contact-item"><div class="label">Address</div><div><div id="address">Masinop St. Lingahan Malanday Valenzuela City</div></div></div>
+        <div class="contact-item"><div class="label">Phone</div><div><div id="phone">+63 993 325 3103</div></div></div>
+        <div class="contact-item"><div class="label">Email</div><div><div id="email">andreiwaje75@gmail.com</div></div></div>
+      </div>
+
+      <div class="skills">
+        <div class="label" style="display:block;margin-bottom:8px">IT Skills</div>
+        <div id="skill-pills">
+          <span class="skill-pill">HTML</span>
+          <span class="skill-pill">CSS</span>
+          <span class="skill-pill">JavaScript</span>
+          <span class="skill-pill">Networking</span>
+          <span class="skill-pill">Linux</span>
+        </div>
+      </div>
+
+      <div class="personal">
+        <div class="label" style="display:block;margin-bottom:8px">Personal</div>
+        <div class="contact-item"><div class="label small">Birthday</div><div class="small" id="birthday">Jan 23, 2004</div></div>
+        <div class="contact-item"><div class="label small">Age</div><div class="small" id="age">21</div></div>
+        <div class="contact-item"><div class="label small">Religion</div><div class="small" id="religion">Catholic</div></div>
+        <div class="contact-item"><div class="label small">Height</div><div class="small" id="height">167 cm</div></div>
+        <div class="contact-item"><div class="label small">Weight</div><div class="small" id="weight">55 kg</div></div>
+        <div class="contact-item"><div class="label small">Nickname</div><div class="small" id="nickname">Andrei</div></div>
+        <div class="contact-item"><div class="label small">Nationality</div><div class="small" id="nationality">Filipino</div></div>
+      </div>
+
+
+    </aside>
+
+    <main class="right">
+      <section class="section">
+        <h2><span class="divider"></span> Objective / Purpose</h2>
+        <p class="objective" id="objective"> “To apply my knowledge and skills in Information Technology to contribute to the efficiency and growth of your organization, while further enhancing my technical expertise in networking, software development, and system administration. I aim to take part in projects that challenge me to grow professionally and allow me to provide valuable solutions to both technical and organizational needs.”.</p>
+      </section>
+
+      <section class="section">
+        <h2><span class="divider"></span> Educational Background</h2>
+        <div class="edu-item">
+          <strong id="edu-school">Bachelor of Science in Information Technology</strong>
+          <div class="muted" id="edu-date">Global Reciprocal Colleges — 2024 - 2025</div>
+          <div class="small" id="edu-details">Relevant subjects: Networks, OS, Web Dev, Database</div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2><span class="divider"></span> Certificates & Awards</h2>
+        <div class="certs" id="certs">
+          <div class="small">• Certificate: CCNA Discovery — 2021</div>
+          <div class="small">• Workshop: Linux System Administration — 2022</div>
+          <div class="small">• Award: Best Capstone Project — 2020</div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2><span class="divider"></span> Work Experience</h2>
+        <div class="job-item">
+          <strong id="job-title">J&T Express Staff</strong>
+          <div class="muted" id="job-date">J&T — 2024 - 2025</div>
+          <ul class="clean" id="job-desc">
+            <li>Installed and configured network devices and endpoints.</li>
+            <li>Provided first-line support and troubleshooting for users.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2><span class="divider"></span> Additional / Related Skills</h2>
+        <div class="info-grid">
+          <div class="card"><strong>Languages</strong><div class="muted">English, Filipino</div></div>
+          <div class="card"><strong>Tools</strong><div class="muted">Git, Docker, Wireshark</div></div>
+          <div class="card"><strong>Soft Skills</strong><div class="muted">Communication, Teamwork, Problem Solving</div></div>
+        </div>
+      </section>
+    </main>
+
+  </article>
+</body>
+</html>
